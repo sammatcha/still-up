@@ -95,13 +95,6 @@ export const projects: Project[] = [
         date: "Aug 19, 2026",
     },
     {
-        id: "paycheck",
-        name: "Paycheck Tracker",
-        status: "Active",
-        stack: ["React", "Express", "Postgres"],
-        date: "Oct 7, 2026",
-    },
-    {
         id: "stillup",
         name: "Still Up",
         status: "Active",

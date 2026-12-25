@@ -18,6 +18,14 @@ export const patches: Patch[] = [
             "Blackbox probes the deep health route every 24 hours. Prometheus scrapes that probe, and Alertmanager fires when it fails. The check reads the demo user, confirms the Plaid token still works, and requires Plaid to return an account.",
         changes: [
             {
+            kind: "Fix",
+            items: ["Dashboard was down until I logged in again"],
+            },
+            {
+            kind: "Known issues",
+            items: ["Discord alert can say resolved while the dashboard is still down"],
+            },
+            {
                 kind: "Fix",
                 items: [
                     "Deep health check runs every 24 hours and confirms the demo user exists, the token still works, and Plaid returns an account",
@@ -48,12 +56,18 @@ export const patches: Patch[] = [
         ],
     },
     {
-        id: "paycheck-split",
-        projectId: "paycheck",
+        id: "splitter",
+        projectId: "splitter",
         date: "Oct 7, 2026",
         devNotes:
             "Saved default percentages split a paycheck into buckets. The public demo uses a separate database of seeded fake data.",
         changes: [
+            {
+                kind: 'Fix',
+                items: [
+                    "App was down after its container stopped; they now have a restart policy.",
+                ]
+            },
             {
                  kind: "New",
                 items: [
